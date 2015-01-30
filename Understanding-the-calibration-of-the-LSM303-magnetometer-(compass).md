@@ -28,7 +28,7 @@ var magIntervalObj = setInterval(function() {
     console.log(headingTemp, axesTemp);
 }, 200);
 ```
-
+_Obviously, not the full code._
 When starting the application, you can send console output to a text file like this: node app > caldata.txt.  Continue spinning slowly until you have made several revolutions.  When complete, open caldata.txt up in Excel.  Open it as space delimited in the open data wizard.  This will break your data out in columns.  Then, it is simply a matter of finding the min and max values of each.  You can use =min() or =max() in Excel.
 
 Another option is simply to write an easy app which looks for min / max values while spinning and throws out previously min / max numbers.  Like:
@@ -80,4 +80,5 @@ var magIntervalObj = setInterval(function() {
     }
 }, 200);
 ```
+_Obviously, not the full code._
 **#ToDo -- Will make a few examples and move these over to examples in the code.**
